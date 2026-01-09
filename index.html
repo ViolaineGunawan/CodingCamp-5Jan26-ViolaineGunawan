@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>To-do List - Violaine Gunawan</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <!-- Header -->
+    <header>
+      <h1>To-do List</h1>
+    </header>
+
+    <!-- Main -->
+    <main>
+      <!-- Add to-do -->
+      <section>
+        <form>
+          <input type="text" id="judultodo" placeholder="Add to-do..." />
+          <input type="date" id="tgltodo" />
+          <button type="button" onclick=addtodo() id="submittodo">Add</button>
+        </form>
+      </section>
+      <hr />
+      <!-- Filter/Delete All-->
+      <section>
+        <form>
+          <select onchange="viewtodo(this.value)">
+            <option value="no">No Filter</option>
+            <option value="done">Done</option>
+            <option value="notdone">Not Done</option>
+          </select>
+          <button onclick=deleteall() id="deleteall">Delete All</button>
+        </form>
+      </section>
+
+      <!-- View to-do -->
+      <section>
+        <table>
+          <thead>
+            <tr>
+              <th>Task</th>
+              <th>Due Date</th>
+              <th>Status</th>
+              <th>Actions</th>
+            </tr>
+          </thead>
+          <tbody id="isitodo">
+          </tbody>
+        </table>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+      <p>2026 - Vio's To-do List Website</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>

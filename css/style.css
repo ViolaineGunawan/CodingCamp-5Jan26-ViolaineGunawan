@@ -1,0 +1,37 @@
+*{
+    align-content: center;
+    justify-items: center;
+    font-family: Verdana, sans-serif;
+}
+
+/* background halaman */
+body{
+  background:#26648E;
+  min-height:100vh;
+
+}
+header{
+  color:#FFE3B3;
+}
+
+/* kotak todo di tengah */
+main{
+  background:#FFE3B3;
+  border-radius: 5px;
+  padding-top: 10px;
+  padding-left: 10px;
+  padding-bottom: 10px;
+  padding-right: 10px;
+}
+th{
+  background:#26648E;
+  color:white;
+}
+button{
+  background:#26648E;
+  color:white;
+  border:none;
+}
+footer{
+  color:#FFE3B3;
+}
